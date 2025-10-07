@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manuel Calderon - Portafolio</title>
+  
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#">Calev</a>
+      <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <i class="bi bi-list fs-1"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link active" href="#inicio">inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#perfil">perfil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#habilidades">habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portafolio">portafolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#estudios">estudios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experiencia">experiencia</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hobbies">hobbies</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="inicio">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <!-- Columna Izquierda -->
+        <div class="col-lg-6">
+          <h1 class="hero-name">
+            Manuel<span class="lastname">Calderon</span>
+          </h1>
+
+          <div class="info-box">
+            Creo sitios modernos, responsivos y funcionales que ofrecen una gran experiencia al usuario.
+          </div>
+
+          <a class="btn-contacto" href="https://wa.me/TU_NUMERO" target="_blank">
+            <span>Contactame</span>
+            <span class="icon-whatsapp">
+              <i class="bi bi-whatsapp"></i>
+            </span>
+          </a>
+
+          <div class="social-icons">
+            <a href="#" aria-label="GitHub">
+              <i class="bi bi-github"></i>
+            </a>
+            <a href="#" aria-label="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+            <a href="#" aria-label="Teléfono">
+              <i class="bi bi-telephone"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Columna Derecha - Imagen -->
+        <div class="col-lg-6">
+          <div class="image-container">
+            <div class="doodles-container">
+              <svg class="doodle-svg" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+                <g fill="none" stroke="#0fc5c9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+                  <path d="M400,80c176,0,320,144,320,320S576,720,400,720,80,576,80,400,224,80,400,80Z" stroke-dasharray="12 18"/>
+                  <path d="M180 330c20-30 50-50 85-65M640 420c-15 55-52 97-97 126"/>
+                  <path d="M540 240l30 18-30 18-30-18zM260 520l25 15-25 15-25-15z"/>
+                  <circle cx="452" cy="170" r="18"/>
+                  <circle cx="592" cy="335" r="18"/>
+                  <circle cx="196" cy="265" r="14"/>
+                </g>
+              </svg>
+            </div>
+            
+            <img class="profile-image w-75" src="img/photo.png" alt="Foto de Manuel Calderon">            
+            <div class="image-shadow"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Mi Perfil -->
+  <section class="seccion-perfil" id="perfil">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <!-- Columna Izquierda - Texto -->
+        <div class="col-lg-6">
+          <h2><span class="highlight">Mi</span> Perfil</h2>
+          
+          <div class="perfil-texto">
+            <p>
+              Soy <span class="estudiante">estudiante</span> de Análisis y Desarrollo de Software con enfoque en desarrollo web. Manejo lenguajes como 
+              <span class="js">JavaScript</span>, 
+              <span class="html">HTML</span>, 
+              <span class="css">CSS</span>, 
+              <span class="bootstrap">Bootstrap</span> y 
+              <span class="php">PHP</span>. Me apasiona crear interfaces funcionales y adaptables, siempre buscando mejorar mis habilidades y aportar soluciones prácticas a cada proyecto.
+            </p>
+          </div>
+        </div>
+
+        <!-- Columna Derecha - Imagen -->
+        <div class="col-lg-6">
+          <img class="perfil-imagen" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80" alt="Programación y desarrollo web">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Habilidades -->
+  <section class="seccion-habilidades" id="habilidades">
+    <div class="container">
+      <!-- Texto introductorio -->
+      <p class="intro-text">
+        Actualmente esta es la gama de <span class="highlight">habilidades</span> o <span class="highlight">lenguajes</span> que puedo manejar a un nivel profesional
+      </p>
+
+      <!-- Habilidades Técnicas -->
+      <div class="row gy-4">
+        <!-- Columna Izquierda -->
+        <div class="col-lg-6">
+          <!-- PHP -->
+          <div class="habilidad-item">
+            <div class="habilidad-header">
+              <span class="habilidad-nombre">Php</span>
+              <span class="habilidad-porcentaje">90%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+          </div>
+
+          <!-- JavaScript -->
+          <div class="habilidad-item">
+            <div class="habilidad-header">
+              <span class="habilidad-nombre">JavaScript</span>
+              <span class="habilidad-porcentaje">95%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" role="progressbar" style="width: 95%" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+          </div>
+
+          <!-- Bootstrap -->
+          <div class="habilidad-item">
+            <div class="habilidad-header">
+              <span class="habilidad-nombre">Bootstrap</span>
+              <span class="habilidad-porcentaje">75%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha -->
+        <div class="col-lg-6">
+          <!-- HTML 5 -->
+          <div class="habilidad-item">
+            <div class="habilidad-header">
+              <span class="habilidad-nombre">Html 5</span>
+              <span class="habilidad-porcentaje">85%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+          </div>
+
+          <!-- SQL -->
+          <div class="habilidad-item">
+            <div class="habilidad-header">
+              <span class="habilidad-nombre">SQL</span>
+              <span class="habilidad-porcentaje">90%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+          </div>
+
+          <!-- CSS -->
+          <div class="habilidad-item">
+            <div class="habilidad-header">
+              <span class="habilidad-nombre">Css</span>
+              <span class="habilidad-porcentaje">90%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Habilidades Blandas -->
+      <div class="habilidades-blandas">
+        <h3>Habilidades Blandas</h3>
+        
+        <div class="row gy-3">
+          <!-- Columna Izquierda -->
+          <div class="col-md-6">
+            <div class="habilidad-blanda-item">
+              <h4>Pensamiento crítico</h4>
+            </div>
+            
+            <div class="habilidad-blanda-item">
+              <h4>Comunicación efectiva</h4>
+            </div>
+            
+            <div class="habilidad-blanda-item">
+              <h4>Adaptabilidad</h4>
+            </div>
+          </div>
+
+          <!-- Columna Derecha -->
+          <div class="col-md-6">
+            <div class="habilidad-blanda-item">
+              <h4>Trabajo en equipo</h4>
+            </div>
+            
+            <div class="habilidad-blanda-item">
+              <h4>Gestión del tiempo</h4>
+            </div>
+            
+            <div class="habilidad-blanda-item">
+              <h4>Resolución de problemas</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Carrusel de Proyectos -->
+  <section class="seccion-carrusel" id="portafolio">
+    <div class="container">
+      <h2 class="text-center mb-5"><span class="highlight">Explora</span> Mis Proyectos</h2>
+      
+      <!-- Carrusel -->
+      <div id="proyectosCarrusel" class="carousel slide" data-bs-ride="false">
+        <div class="carousel-inner">
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <div class="row g-4">
+              <!-- Tarjeta 1 - Viajes -->
+              <div class="col-lg-4">
+                <div class="card-proyecto">
+                  <div class="card-badge orange">TURISMO</div>
+                  <h3 class="card-titulo-unificado">Plataforma de Viajes</h3>
+                  <div class="card-imagen-unificada">
+                    <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=400&q=80" alt="Viajes">
+                  </div>
+                  <p class="card-descripcion">Sistema completo de reservas y planificación de viajes con integración de mapas y recomendaciones personalizadas.</p>
+                  <div class="card-tecnologias">
+                    <span class="tech-tag">HTML</span>
+                    <span class="tech-tag">CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                  </div>
+                  <div class="card-acciones">
+                    <a href="#" class="btn-proyecto btn-primary-custom">Ver Demo</a>
+                    <a href="#" class="btn-proyecto btn-secondary-custom"><i class="bi bi-github"></i></a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tarjeta 2 - JavaScript -->
+              <div class="col-lg-4">
+                <div class="card-proyecto dark">
+                  <div class="card-badge cyan">EDUCACIÓN</div>
+                  <h3 class="card-titulo-unificado">Algoritmos con JavaScript</h3>
+                  <div class="card-imagen-unificada">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&q=80" alt="JavaScript">
+                  </div>
+                  <p class="card-descripcion">Curso interactivo de algoritmos y estructuras de datos en JavaScript vanilla. Nivel intermedio/avanzado.</p>
+                  <div class="card-tecnologias">
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Algoritmos</span>
+                    <span class="tech-tag">ES6+</span>
+                  </div>
+                  <div class="card-acciones">
+                    <a href="#" class="btn-proyecto btn-primary-custom">Ver Curso</a>
+                    <a href="#" class="btn-proyecto btn-secondary-custom"><i class="bi bi-code-slash"></i></a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tarjeta 3 - Fitness -->
+              <div class="col-lg-4">
+                <div class="card-proyecto purple">
+                  <div class="card-badge yellow">SALUD</div>
+                  <h3 class="card-titulo-unificado">App de Fitness</h3>
+                  <div class="card-imagen-unificada">
+                    <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&q=80" alt="Fitness">
+                  </div>
+                  <p class="card-descripcion">Aplicación de seguimiento de ejercicios y rutinas personalizadas con estadísticas en tiempo real.</p>
+                  <div class="card-tecnologias">
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">MongoDB</span>
+                  </div>
+                  <div class="card-acciones">
+                    <a href="#" class="btn-proyecto btn-primary-custom">Ver App</a>
+                    <a href="#" class="btn-proyecto btn-secondary-custom"><i class="bi bi-phone"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <div class="row g-4">
+              <!-- Tarjeta 4 - E-commerce -->
+              <div class="col-lg-4">
+                <div class="card-proyecto">
+                  <div class="card-badge orange">E-COMMERCE</div>
+                  <h3 class="card-titulo-unificado">Tienda Online</h3>
+                  <div class="card-imagen-unificada">
+                    <img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=400&q=80" alt="E-commerce">
+                  </div>
+                  <p class="card-descripcion">Plataforma completa de comercio electrónico con carrito de compras, pasarela de pagos y panel administrativo.</p>
+                  <div class="card-tecnologias">
+                    <span class="tech-tag">PHP</span>
+                    <span class="tech-tag">MySQL</span>
+                    <span class="tech-tag">Bootstrap</span>
+                  </div>
+                  <div class="card-acciones">
+                    <a href="#" class="btn-proyecto btn-primary-custom">Ver Tienda</a>
+                    <a href="#" class="btn-proyecto btn-secondary-custom"><i class="bi bi-cart"></i></a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tarjeta 5 - UI/UX -->
+              <div class="col-lg-4">
+                <div class="card-proyecto dark">
+                  <div class="card-badge cyan">DISEÑO</div>
+                  <h3 class="card-titulo-unificado">Portafolio UI/UX</h3>
+                  <div class="card-imagen-unificada">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&q=80" alt="Diseño">
+                  </div>
+                  <p class="card-descripcion">Colección de diseños modernos para web y móvil. Interfaces intuitivas centradas en la experiencia del usuario.</p>
+                  <div class="card-tecnologias">
+                    <span class="tech-tag">Figma</span>
+                    <span class="tech-tag">Adobe XD</span>
+                    <span class="tech-tag">Illustrator</span>
+                  </div>
+                  <div class="card-acciones">
+                    <a href="#" class="btn-proyecto btn-primary-custom">Ver Diseños</a>
+                    <a href="#" class="btn-proyecto btn-secondary-custom"><i class="bi bi-palette"></i></a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tarjeta 6 - Restaurant -->
+              <div class="col-lg-4">
+                <div class="card-proyecto purple">
+                  <div class="card-badge yellow">RESTAURANTE</div>
+                  <h3 class="card-titulo-unificado">Sistema de Reservas</h3>
+                  <div class="card-imagen-unificada">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&q=80" alt="Restaurant">
+                  </div>
+                  <p class="card-descripcion">Gestión completa de reservas, menú digital y pedidos en línea para restaurantes modernos.</p>
+                  <div class="card-tecnologias">
+                    <span class="tech-tag">Vue.js</span>
+                    <span class="tech-tag">Express</span>
+                    <span class="tech-tag">PostgreSQL</span>
+                  </div>
+                  <div class="card-acciones">
+                    <a href="#" class="btn-proyecto btn-primary-custom">Ver Sistema</a>
+                    <a href="#" class="btn-proyecto btn-secondary-custom"><i class="bi bi-restaurant"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-item">
+            <div class="row g-4">
+              <!-- Tarjeta 7 - App Móvil -->
+              <div class="col-lg-4">
+                <div class="card-proyecto">
+                  <div class="card-badge orange">MOBILE APP</div>
+                  <h3 class="card-titulo-unificado">App de Productividad</h3>
+                  <div class="card-imagen-unificada">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&q=80" alt="App móvil">
+                  </div>
+                  <p class="card-descripcion">Aplicación multiplataforma para gestión de tareas y proyectos con sincronización en la nube.</p>
+                  <div class="card-tecnologias">
+                    <span class="tech-tag">React Native</span>
+                    <span class="tech-tag">Firebase</span>
+                    <span class="tech-tag">Redux</span>
+                  </div>
+                  <div class="card-acciones">
+                    <a href="#" class="btn-proyecto btn-primary-custom">Ver App</a>
+                    <a href="#" class="btn-proyecto btn-secondary-custom"><i class="bi bi-phone"></i></a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tarjeta 8 - Backend -->
+              <div class="col-lg-4">
+                <div class="card-proyecto dark">
+                  <div class="card-badge cyan">BACKEND</div>
+                  <h3 class="card-titulo-unificado">API REST Empresarial</h3>
+                  <div class="card-imagen-unificada">
+                    <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400&q=80" alt="Backend">
+                  </div>
+                  <p class="card-descripcion">Sistema de gestión empresarial con arquitectura REST, autenticación JWT y documentación completa.</p>
+                  <div class="card-tecnologias">
+                    <span class="tech-tag">PHP</span>
+                    <span class="tech-tag">MySQL</span>
+                    <span class="tech-tag">API REST</span>
+                  </div>
+                  <div class="card-acciones">
+                    <a href="#" class="btn-proyecto btn-primary-custom">Ver API</a>
+                    <a href="#" class="btn-proyecto btn-secondary-custom"><i class="bi bi-database"></i></a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tarjeta 9 - E-Learning -->
+              <div class="col-lg-4">
+                <div class="card-proyecto purple">
+                  <div class="card-badge yellow">E-LEARNING</div>
+                  <h3 class="card-titulo-unificado">Plataforma Educativa</h3>
+                  <div class="card-imagen-unificada">
+                    <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=400&q=80" alt="Education">
+                  </div>
+                  <p class="card-descripcion">Sistema completo de educación en línea con cursos, evaluaciones automatizadas y certificados digitales.</p>
+                  <div class="card-tecnologias">
+                    <span class="tech-tag">Laravel</span>
+                    <span class="tech-tag">Vue.js</span>
+                    <span class="tech-tag">MySQL</span>
+                  </div>
+                  <div class="card-acciones">
+                    <a href="#" class="btn-proyecto btn-primary-custom">Ver Plataforma</a>
+                    <a href="#" class="btn-proyecto btn-secondary-custom"><i class="bi bi-book"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controles -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#proyectosCarrusel" data-bs-slide="prev">
+          <span class="carousel-control-icon"><i class="bi bi-chevron-left"></i></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#proyectosCarrusel" data-bs-slide="next">
+          <span class="carousel-control-icon"><i class="bi bi-chevron-right"></i></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Mis Estudios -->
+  <section class="seccion-estudios" id="estudios">
+    <div class="container">
+      <h2 class="text-center mb-5">Mis <span class="highlight">estudios</span></h2>
+      
+      <div class="timeline">
+        <!-- Item 1 - 2020 -->
+        <div class="timeline-item">
+          <div class="timeline-content left">
+            <div class="timeline-box">
+              <h3>Técnico en Manejo Ambiental</h3>
+              <p>Capacitación en gestión ambiental y prácticas sostenibles - SENA (finalizado)</p>
+            </div>
+          </div>
+          <div class="timeline-badge">2020</div>
+          <div class="timeline-content right"></div>
+        </div>
+
+        <!-- Item 2 - 2022 -->
+        <div class="timeline-item">
+          <div class="timeline-content left"></div>
+          <div class="timeline-badge">2022</div>
+          <div class="timeline-content right">
+            <div class="timeline-box">
+              <h3>Tecnólogo en Gestión Administrativa</h3>
+              <p>He tomado cursos cortos de ingles, aunque mi mayor progreso es aprenderlo por mi cuenta logrando un nivel B1</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 - 2024 -->
+        <div class="timeline-item">
+          <div class="timeline-content left">
+            <div class="timeline-box">
+              <h3>Cursos de Inglés</h3>
+              <p>He tomado cursos cortos de ingles, aunque mi mayor progreso es aprenderlo por mi cuenta logrando un nivel B1</p>
+            </div>
+          </div>
+          <div class="timeline-badge">2024</div>
+          <div class="timeline-content right"></div>
+        </div>
+
+        <!-- Item 4 - 2025 -->
+        <div class="timeline-item">
+          <div class="timeline-content left"></div>
+          <div class="timeline-badge">2025</div>
+          <div class="timeline-content right">
+            <div class="timeline-box">
+              <h3>Tecnólogo en Análisis y Desarrollo de Software</h3>
+              <p>Es lo que estoy estudiando en el momento por lo que estoy totalmente enfocado en ello para alcanzar el mejor nivel posible</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Experiencia -->
+  <section class="seccion-experiencia" id="experiencia">
+    <div class="container">
+      <div class="experiencia-container">
+        <!-- Título vertical -->
+        <div class="titulo-vertical">
+          <h2>Experiencia</h2>
+        </div>
+
+        <!-- Contenedor de experiencias -->
+        <div class="experiencias-wrapper">
+          <!-- Experiencia 1 -->
+          <div class="experiencia-item">
+            <div class="exp-badge">2024</div>
+            <div class="exp-content">
+              <h3>Cursos de Ingles</h3>
+              <p>He tomado cursos cortos de ingles, aunque mi mayor progreso es aprenderlo por mi cuenta logrando un nivel B1</p>
+            </div>
+          </div>
+
+          <!-- Experiencia 2 -->
+          <div class="experiencia-item">
+            <div class="exp-badge">2024</div>
+            <div class="exp-content">
+              <h3>Proyectos Personales</h3>
+              <p>Actualmente me encuentro desarrollando un proyecto para un equipo de volleyball, el cual me exige a mejorar continuamente</p>
+            </div>
+          </div>
+
+          <!-- Experiencia 3 -->
+          <div class="experiencia-item">
+            <div class="exp-badge">2022</div>
+            <div class="exp-content">
+              <h3>Asistente Administartivo</h3>
+              <p>Trabaje como asistente administartivo en una empresa de seguros donde desempeñaba diferentes responsabilidades</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Contacto -->
+  <section class="seccion-contacto" id="contacto">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <!-- Columna Izquierda - Título e Imagen -->
+        <div class="col-lg-5">
+          <div class="contacto-info">
+            <h2 class="contacto-titulo">¿Tienes un <span class="highlight">Proyecto</span> en Mente?</h2>
+            <div class="contacto-imagen">
+              <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&q=80" alt="Trabajo en equipo">
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha - Formulario -->
+        <div class="col-lg-7">
+          <form class="formulario-contacto" id="contactForm">
+            <div class="row g-4">
+              <!-- Nombre y Email en la misma fila -->
+              <div class="col-md-6">
+                <label class="form-label">Tu Nombre</label>
+                <input type="text" class="form-control" name="nombre" placeholder="Nombre" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Tu Email</label>
+                <input type="email" class="form-control" name="email" placeholder="Email" required>
+              </div>
+
+              <!-- Mensaje -->
+              <div class="col-12">
+                <label class="form-label">Mensaje</label>
+                <textarea class="form-control" name="mensaje" rows="7" placeholder="Mensaje" required></textarea>
+              </div>
+
+              <!-- Botón Enviar -->
+              <div class="col-12">
+                <button type="submit" class="btn-enviar">
+                  Enviar
+                  <i class="bi bi-send-fill"></i>
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JS -->
+  <script src="main.js"></script>
+</body>
+</html>
